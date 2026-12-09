@@ -15,14 +15,7 @@ function ProductCard({ products }) {
                     </div>
 
                     <div className="flex gap-2 mt-4">
-                        <a
-                            href={item.url}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="flex-1 text-center bg-blue-600 text-white py-2 rounded-lg font-medium hover:bg-blue-700"
-                        >
-                            Buy
-                        </a>
+                        <button className="flex-1 text-center bg-blue-600 text-white py-2 rounded-lg font-medium hover:bg-blue-700">Buy</button>
                         <button className="flex-1 border border-blue-600 text-blue-600 py-2 rounded-lg font-medium hover:bg-blue-50">
                             Add To Cart
                         </button>

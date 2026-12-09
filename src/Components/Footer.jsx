@@ -1,7 +1,7 @@
 function Footer()
 {
     return(
-        <h1>Footer</h1>
+        <h1 className="text-xl font-bold">Footer</h1>
     )
 }
 export default Footer;
