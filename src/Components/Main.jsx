@@ -75,7 +75,7 @@ function Main() {
         <>
             {/* <NavBar /> */}
             <div className="bg-gradient-to-br from-blue-600 via-blue-700 to-indigo-900 min-h-lvh p-6">
-                <h1 className="text-white text-3xl font-bold mb-6">Main</h1>
+                {/* <h1 className="text-white text-3xl font-bold mb-6">u</h1> */}
                 <ProductCard products={dummyProducts} />
             </div>
         </>

@@ -7,7 +7,7 @@ function NavBar() {
             <h1 className="text-amber-700 text-xl font-bold">Xians Stores</h1>
             <SearchBar />
 
-            <nav className="flex gap-5">
+            <nav className="flex gap-5 items-center">
                 <a className="text-xl font-bold hover:underline hover:decoration-2" href="#">Order</a>
                 <Cart />
                 <Login />
